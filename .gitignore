@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Game files and build output
+/Digimon World 2/
+*.bin
+*.cue
+*.ppf
+*.zip
